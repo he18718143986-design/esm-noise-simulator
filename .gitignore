@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.esm/
+.env
+
+# Simulation outputs & user data
+*.csv
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.obj
+*.zip
+simulation_config.json
+sensitive_points*.csv
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

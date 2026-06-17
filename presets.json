@@ -1,0 +1,263 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "description": "声源和建筑材料预设参数库，与 ISO 9613-2 传播计算方法兼容使用",
+    "note": "本文件中的参数为工程典型值或经验值，用于配合 ISO 9613-2 标准进行噪声传播计算",
+    "parameter_types": {
+      "typical": "典型值 - 基于标准或规范中的典型参数",
+      "empirical": "工程经验值 - 基于工程实践和经验数据",
+      "manufacturer": "制造商数据 - 基于设备制造商提供的技术参数"
+    }
+  },
+  "sources": [
+    {
+      "type": "主变",
+      "category": "transformer",
+      "voltage_kv": 110,
+      "capacity_mva": 50,
+      "default_name": "主变 110kV/50MVA",
+      "Lw": 98.0,
+      "Lw_min": 95.0,
+      "Lw_max": 101.0,
+      "Q": 1.0,
+      "height": 6.0,
+      "description": "110kV/50MVA 主变压器（典型声功率级）",
+      "indoor_loss_dB": 0.0,
+      "spectrum": [95.0, 96.0, 97.0, 98.0, 97.0, 95.0, 93.0, 90.0, 88.0, 86.0, 83.0, 80.0, 78.0, 76.0, 74.0, 72.0, 70.0, 68.0],
+      "parameter_source": {
+        "type": "typical",
+        "standards": ["GB/T 1094.10-2003", "IEC 60076-10"],
+        "description": "基于 GB/T 1094.10 和 IEC 60076-10 中 110kV/50MVA 主变压器的典型声功率级数据",
+        "reference": "GB/T 1094.10-2003《电力变压器 第10部分：声级测定》，IEC 60076-10:2016"
+      }
+    },
+    {
+      "type": "主变",
+      "category": "transformer",
+      "voltage_kv": 110,
+      "capacity_mva": 63,
+      "default_name": "主变 110kV/63MVA",
+      "Lw": 100.0,
+      "Lw_min": 97.0,
+      "Lw_max": 103.0,
+      "Q": 1.0,
+      "height": 6.0,
+      "description": "110kV/63MVA 主变压器",
+      "indoor_loss_dB": 0.0,
+      "spectrum": [97.0, 98.0, 99.0, 100.0, 99.0, 97.0, 95.0, 92.0, 90.0, 88.0, 85.0, 82.0, 80.0, 78.0, 76.0, 74.0, 72.0, 70.0],
+      "parameter_source": {
+        "type": "typical",
+        "standards": ["GB/T 1094.10-2003", "IEC 60076-10"],
+        "description": "基于 GB/T 1094.10 和 IEC 60076-10 中 110kV/63MVA 主变压器的典型声功率级数据",
+        "reference": "GB/T 1094.10-2003《电力变压器 第10部分：声级测定》，IEC 60076-10:2016"
+      }
+    },
+    {
+      "type": "主变",
+      "category": "transformer",
+      "voltage_kv": 110,
+      "capacity_mva": 100,
+      "default_name": "主变 110kV/100MVA",
+      "Lw": 103.0,
+      "Lw_min": 100.0,
+      "Lw_max": 106.0,
+      "Q": 1.0,
+      "height": 6.5,
+      "description": "110kV/100MVA 主变压器（大容量）",
+      "indoor_loss_dB": 0.0,
+      "spectrum": [100.0, 101.0, 102.0, 103.0, 102.0, 100.0, 98.0, 95.0, 93.0, 91.0, 88.0, 85.0, 83.0, 81.0, 79.0, 77.0, 75.0, 73.0],
+      "parameter_source": {
+        "type": "typical",
+        "standards": ["GB/T 1094.10-2003", "IEC 60076-10"],
+        "description": "基于 GB/T 1094.10 和 IEC 60076-10 中 110kV/100MVA 主变压器的典型声功率级数据",
+        "reference": "GB/T 1094.10-2003《电力变压器 第10部分：声级测定》，IEC 60076-10:2016"
+      }
+    },
+    {
+      "type": "主变",
+      "category": "transformer",
+      "voltage_kv": 220,
+      "capacity_mva": 120,
+      "default_name": "主变 220kV/120MVA",
+      "Lw": 105.0,
+      "Lw_min": 102.0,
+      "Lw_max": 108.0,
+      "Q": 1.0,
+      "height": 7.0,
+      "description": "220kV/120MVA 主变压器",
+      "indoor_loss_dB": 0.0,
+      "spectrum": [102.0, 103.0, 104.0, 105.0, 104.0, 102.0, 100.0, 97.0, 95.0, 93.0, 90.0, 87.0, 85.0, 83.0, 81.0, 79.0, 77.0, 75.0],
+      "parameter_source": {
+        "type": "typical",
+        "standards": ["GB/T 1094.10-2003", "IEC 60076-10"],
+        "description": "基于 GB/T 1094.10 和 IEC 60076-10 中 220kV/120MVA 主变压器的典型声功率级数据",
+        "reference": "GB/T 1094.10-2003《电力变压器 第10部分：声级测定》，IEC 60076-10:2016"
+      }
+    },
+    {
+      "type": "主变",
+      "category": "transformer",
+      "voltage_kv": 220,
+      "capacity_mva": 180,
+      "default_name": "主变 220kV/180MVA",
+      "Lw": 107.0,
+      "Lw_min": 104.0,
+      "Lw_max": 110.0,
+      "Q": 1.0,
+      "height": 7.5,
+      "description": "220kV/180MVA 主变压器（大容量）",
+      "indoor_loss_dB": 0.0,
+      "spectrum": [104.0, 105.0, 106.0, 107.0, 106.0, 104.0, 102.0, 99.0, 97.0, 95.0, 92.0, 89.0, 87.0, 85.0, 83.0, 81.0, 79.0, 77.0],
+      "parameter_source": {
+        "type": "typical",
+        "standards": ["GB/T 1094.10-2003", "IEC 60076-10"],
+        "description": "基于 GB/T 1094.10 和 IEC 60076-10 中 220kV/180MVA 主变压器的典型声功率级数据",
+        "reference": "GB/T 1094.10-2003《电力变压器 第10部分：声级测定》，IEC 60076-10:2016"
+      }
+    },
+    {
+      "type": "主变",
+      "category": "transformer",
+      "voltage_kv": 500,
+      "capacity_mva": 240,
+      "default_name": "主变 500kV/240MVA",
+      "Lw": 110.0,
+      "Lw_min": 108.0,
+      "Lw_max": 113.0,
+      "Q": 1.0,
+      "height": 8.0,
+      "description": "500kV/240MVA 主变压器（超高压大容量）",
+      "indoor_loss_dB": 0.0,
+      "spectrum": [107.0, 108.0, 109.0, 110.0, 109.0, 107.0, 105.0, 102.0, 100.0, 98.0, 95.0, 92.0, 90.0, 88.0, 86.0, 84.0, 82.0, 80.0],
+      "parameter_source": {
+        "type": "typical",
+        "standards": ["GB/T 1094.10-2003", "IEC 60076-10"],
+        "description": "基于 GB/T 1094.10 和 IEC 60076-10 中 500kV/240MVA 主变压器的典型声功率级数据",
+        "reference": "GB/T 1094.10-2003《电力变压器 第10部分：声级测定》，IEC 60076-10:2016"
+      }
+    },
+    {
+      "type": "主变",
+      "category": "transformer",
+      "voltage_kv": 500,
+      "capacity_mva": 400,
+      "default_name": "主变 500kV/400MVA",
+      "Lw": 112.0,
+      "Lw_min": 109.0,
+      "Lw_max": 115.0,
+      "Q": 1.0,
+      "height": 8.5,
+      "description": "500kV/400MVA 主变压器（超高压特大容量）",
+      "indoor_loss_dB": 0.0,
+      "spectrum": [109.0, 110.0, 111.0, 112.0, 111.0, 109.0, 107.0, 104.0, 102.0, 100.0, 97.0, 94.0, 92.0, 90.0, 88.0, 86.0, 84.0, 82.0],
+      "parameter_source": {
+        "type": "typical",
+        "standards": ["GB/T 1094.10-2003", "IEC 60076-10"],
+        "description": "基于 GB/T 1094.10 和 IEC 60076-10 中 500kV/400MVA 主变压器的典型声功率级数据",
+        "reference": "GB/T 1094.10-2003《电力变压器 第10部分：声级测定》，IEC 60076-10:2016"
+      }
+    },
+    {
+      "type": "风扇",
+      "default_name": "散热风机",
+      "Lw": 90.0,
+      "Lw_min": 80.0,
+      "Lw_max": 100.0,
+      "Q": 1.5,
+      "height": 3.0,
+      "indoor_loss_dB": 0.0,
+      "spectrum": [80.0, 82.0, 84.0, 86.0, 88.0, 90.0, 88.0, 86.0, 84.0, 82.0, 80.0, 78.0, 76.0, 74.0, 72.0, 70.0, 68.0, 66.0],
+      "parameter_source": {
+        "type": "empirical",
+        "standards": ["GB/T 2888-2008"],
+        "description": "基于工程经验值，参考 GB/T 2888 中风机噪声的典型参数",
+        "reference": "GB/T 2888-2008《风机和罗茨鼓风机噪声测量方法》，工程经验数据"
+      }
+    },
+    {
+      "type": "开关柜",
+      "default_name": "GIS 开关柜",
+      "Lw": 82.0,
+      "Lw_min": 77.0,
+      "Lw_max": 87.0,
+      "Q": 1.0,
+      "height": 2.5,
+      "indoor_loss_dB": 8.0,
+      "spectrum": [70.0, 71.0, 72.0, 74.0, 75.0, 76.0, 77.0, 76.0, 75.0, 74.0, 73.0, 72.0, 71.0, 70.0, 69.0, 68.0, 67.0, 66.0],
+      "parameter_source": {
+        "type": "empirical",
+        "standards": ["GB/T 11022-2011", "IEC 62271-1"],
+        "description": "基于工程经验值，参考 GIS 开关柜的典型噪声特性，室内损失考虑建筑隔声",
+        "reference": "GB/T 11022-2011《高压开关设备和控制设备标准的共用技术要求》，IEC 62271-1:2017，工程经验数据"
+      }
+    },
+    {
+      "type": "自定义",
+      "default_name": "自定义声源",
+      "Lw": 90.0,
+      "Lw_min": 60.0,
+      "Lw_max": 120.0,
+      "Q": 1.0,
+      "height": 1.5,
+      "indoor_loss_dB": 0.0,
+      "spectrum": [],
+      "parameter_source": {
+        "type": "empirical",
+        "standards": [],
+        "description": "自定义声源模板，参数需用户根据实际情况输入",
+        "reference": "用户自定义参数"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "混凝土围墙",
+      "loss_dB": 20.0,
+      "absorption": 0.10,
+      "reflection": 0.90,
+      "parameter_source": {
+        "type": "typical",
+        "standards": ["GB/T 19889.3-2005", "ISO 717-1"],
+        "description": "基于 GB/T 19889.3 和 ISO 717-1 中混凝土结构的典型隔声和吸声参数",
+        "reference": "GB/T 19889.3-2005《声学 建筑和建筑构件隔声测量 第3部分：建筑构件空气声隔声的实验室测量》，ISO 717-1:2013"
+      }
+    },
+    {
+      "name": "彩钢板围挡",
+      "loss_dB": 12.0,
+      "absorption": 0.30,
+      "reflection": 0.70,
+      "parameter_source": {
+        "type": "empirical",
+        "standards": ["GB/T 19889.3-2005"],
+        "description": "基于工程经验值，彩钢板围挡的典型隔声和吸声参数",
+        "reference": "GB/T 19889.3-2005，工程经验数据"
+      }
+    },
+    {
+      "name": "玻璃幕墙",
+      "loss_dB": 8.0,
+      "absorption": 0.10,
+      "reflection": 0.90,
+      "parameter_source": {
+        "type": "typical",
+        "standards": ["GB/T 19889.3-2005", "GB/T 8485-2008"],
+        "description": "基于 GB/T 19889.3 和 GB/T 8485 中玻璃幕墙的典型隔声和吸声参数",
+        "reference": "GB/T 19889.3-2005，GB/T 8485-2008《建筑门窗空气声隔声性能分级及检测方法》"
+      }
+    },
+    {
+      "name": "复合吸声屏",
+      "loss_dB": 25.0,
+      "absorption": 0.65,
+      "reflection": 0.35,
+      "parameter_source": {
+        "type": "typical",
+        "standards": ["GB/T 20247-2006", "ISO 354"],
+        "description": "基于 GB/T 20247 和 ISO 354 中复合吸声材料的典型隔声和吸声参数",
+        "reference": "GB/T 20247-2006《声学 混响室中吸声系数测量》，ISO 354:2003"
+      }
+    }
+  ]
+}
+
